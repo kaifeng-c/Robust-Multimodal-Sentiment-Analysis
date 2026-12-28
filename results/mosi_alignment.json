@@ -1,0 +1,9 @@
+{
+  "asr": "small.en",
+  "aligner": "WAV2VEC2_ASR_BASE_960H",
+  "split": "test",
+  "clips": 686,
+  "matched": 8447,
+  "words": 9510,
+  "coverage": 0.8882229232386961
+}

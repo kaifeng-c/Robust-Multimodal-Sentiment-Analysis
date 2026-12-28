@@ -1,0 +1,102 @@
+{
+  "MOSI.pkl": [
+    "https://huggingface.co/datasets/tamb2203579/CMU-MOSI/resolve/main/Processed/aligned_50.pkl",
+    "d3994fd25681f9c7ad6e9c6596a6fe9b4beb85ff7d478ba978b124139002e5f9"
+  ],
+  "raw_mosi.zip": [
+    "https://huggingface.co/datasets/tamb2203579/CMU-MOSI/resolve/main/Raw.zip",
+    "f6e1e5865d7589eb961a3f9ea0372a54f9a19bf3f6ab270319c972ba32fade93"
+  ],
+  "MOSI.csv": [
+    "https://huggingface.co/datasets/tamb2203579/CMU-MOSI/resolve/main/label.csv",
+    "dec8b0affc5c7c923688040f091dddb61966afc729f54630ef91d3f51624b821"
+  ],
+  "bert/config.json": [
+    "https://huggingface.co/google-bert/bert-base-uncased/resolve/main/config.json",
+    "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20"
+  ],
+  "bert/model.safetensors": [
+    "https://huggingface.co/google-bert/bert-base-uncased/resolve/main/model.safetensors",
+    "68d45e234eb4a928074dfd868cead0219ab85354cc53d20e772753c6bb9169d3"
+  ],
+  "MOSEI.pkl": [
+    "https://huggingface.co/datasets/tamb2203579/CMU-MOSEI/resolve/main/Processed/aligned_50.pkl",
+    "45eccfb748a87c80ecab9bfac29582e7b1466bf6605ff29d3b338a75120bf791"
+  ],
+  "wavlm/config.json": [
+    "https://huggingface.co/microsoft/wavlm-base-plus/resolve/main/config.json",
+    "fea6df1c2700a3954fc07e70588aecc9055eeb28db2ff57151a2db0d19180ed4"
+  ],
+  "wavlm/preprocessor_config.json": [
+    "https://huggingface.co/microsoft/wavlm-base-plus/resolve/main/preprocessor_config.json",
+    "99272fe8ccfab114b68b478681ea47ee3a1ce62bb788cb92dd6e4f69fb1f1da2"
+  ],
+  "wavlm/pytorch_model.bin": [
+    "https://huggingface.co/microsoft/wavlm-base-plus/resolve/main/pytorch_model.bin",
+    "3bb273a6ace99408b50cfc81afdbb7ef2de02da2eab0234e18db608ce692fe51"
+  ],
+  "small/config.json": [
+    "https://huggingface.co/Systran/faster-whisper-small.en/resolve/main/config.json",
+    "666a9605530ac1f61fa8177f3702b4dacec9966749e42610839fcc32661d5fae"
+  ],
+  "small/model.bin": [
+    "https://huggingface.co/Systran/faster-whisper-small.en/resolve/main/model.bin",
+    "62b2a45b05ee59acb4a5341b33ee35e041395d378d418a18acfe4c9e768ee37a"
+  ],
+  "small/tokenizer.json": [
+    "https://huggingface.co/Systran/faster-whisper-small.en/resolve/main/tokenizer.json",
+    "929c5252409436dce1b38a75d1abbcb5e132d170d8e324e4e04ed915fa2d22df"
+  ],
+  "small/vocabulary.txt": [
+    "https://huggingface.co/Systran/faster-whisper-small.en/resolve/main/vocabulary.txt",
+    "ff77588746d3a2595d32ab5b69ffd7b95ce2441ac57533cb66fc3eb575a115cf"
+  ],
+  "torch/hub/checkpoints/wav2vec2_fairseq_base_ls960_asr_ls960.pth": [
+    "https://download.pytorch.org/torchaudio/models/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "488fd4f16de84438ffc945334278c1b9fb9b7159a806c1080b16111a958c945d"
+  ],
+  "punkt_tab.zip": [
+    "https://raw.githubusercontent.com/nltk/nltk_data/gh-pages/packages/tokenizers/punkt_tab.zip",
+    "e57f64187974277726a3417ca6f181ec5403676c717672eef6a748a7b20e0106"
+  ],
+  "OpenFace.zip": [
+    "https://github.com/TadasBaltrusaitis/OpenFace/releases/download/OpenFace_2.2.0/OpenFace_2.2.0_win_x64.zip",
+    "4201e96f3bc561a0e3a7fa50d2e12ce782b8a685746d63062572cd5296478dec"
+  ],
+  "patches/cen_patches_0.25_of.dat": [
+    "https://www.dropbox.com/s/7na5qsjzz8yfoer/cen_patches_0.25_of.dat?dl=1",
+    "99d3df9888115428075de7b8f1bc86176881de640c2fdf47e2ab0cee556661bf"
+  ],
+  "patches/cen_patches_0.35_of.dat": [
+    "https://www.dropbox.com/s/k7bj804cyiu474t/cen_patches_0.35_of.dat?dl=1",
+    "1070bff51b077ee6a18ce8e1ebbc6f568e1a7a469f6911a8263413878b3df469"
+  ],
+  "patches/cen_patches_0.50_of.dat": [
+    "https://www.dropbox.com/s/ixt4vkbmxgab1iu/cen_patches_0.50_of.dat?dl=1",
+    "3f08124067e326e83e3261a55c79493e745b01138c9c1b59713dd9b17424168e"
+  ],
+  "patches/cen_patches_1.00_of.dat": [
+    "https://www.dropbox.com/s/2t5t1sdpshzfhpj/cen_patches_1.00_of.dat?dl=1",
+    "bed961bbfa2cc41a709d44c1d1d8a92b2537bc46f2fd6ab430c137fedd0e21b0"
+  ],
+  "bert/vocab.txt": [
+    "https://huggingface.co/google-bert/bert-base-uncased/resolve/main/vocab.txt",
+    "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  ],
+  "bert/tokenizer.json": [
+    "https://huggingface.co/google-bert/bert-base-uncased/resolve/main/tokenizer.json",
+    "ce64fce797c24f68df90b40a3f74f579b336a493db14bd583fd520ea0d8c9a98"
+  ],
+  "bert/tokenizer_config.json": [
+    "https://huggingface.co/google-bert/bert-base-uncased/resolve/main/tokenizer_config.json",
+    "a025160ef0431f1a392f6f050c1310f4c5d9fb6f275932dbccba73c4d214bf10"
+  ],
+  "MOSEI.csv": [
+    "https://huggingface.co/datasets/tamb2203579/CMU-MOSEI/resolve/main/label.csv",
+    "52d885bd1e8b29a4c06a69e2b1dd67dd02f7bcbdfa38ad918144fd5673a83521"
+  ],
+  "raw_mosei.zip": [
+    "https://huggingface.co/datasets/tamb2203579/CMU-MOSEI/resolve/main/Raw.zip",
+    "494d5eca2d16ccd5834273aca5b7e845d48209fb92292cba8aada86bf6c9c776"
+  ]
+}

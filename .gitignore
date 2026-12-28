@@ -1,0 +1,31 @@
+# Datasets, intermediate features, downloads and checkpoints
+/data/
+/runs/
+*.pt
+*.pth
+*.pkl
+*.npz
+*.npy
+*.safetensors
+*.bin
+*.log
+*.partial
+*.part*
+*.zip
+*.mp4
+*.wav
+
+# Private and local environment files
+.env
+.env.*
+*.key
+*.pem
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

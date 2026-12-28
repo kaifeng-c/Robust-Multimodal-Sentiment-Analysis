@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 335" width="960" height="335" role="img">
+  <title>Three-class accuracy and MAE versus target masking rate</title>
+  <rect width="960" height="335" fill="#f7f9fc" rx="12" />
+  <text x="729" y="30" fill="#1559b7" style="font: 700 15px Arial,sans-serif" text-anchor="middle">CMU-MOSI</text>
+  <text x="852" y="30" fill="#b04512" style="font: 700 15px Arial,sans-serif" text-anchor="middle">CMU-MOSEI</text>
+  <text x="28" y="30" fill="#152d45" style="font: 700 18px Arial,sans-serif" text-anchor="start">MDKAT-Plus  /  Missing-modality evaluation</text>
+  <text x="65" y="68" fill="#152d45" style="font: 700 16px Arial,sans-serif" text-anchor="start">Three-class accuracy (%)</text>
+  <text x="54" y="265" fill="#46596d" style="font: 400 14px Arial,sans-serif" text-anchor="end">55</text>
+  <path d="M65 260h387" stroke="#d4dfe9" />
+  <text x="54" y="231" fill="#46596d" style="font: 400 14px Arial,sans-serif" text-anchor="end">60</text>
+  <path d="M65 226h387" stroke="#d4dfe9" />
+  <text x="54" y="197" fill="#46596d" style="font: 400 14px Arial,sans-serif" text-anchor="end">65</text>
+  <path d="M65 192h387" stroke="#d4dfe9" />
+  <text x="54" y="163" fill="#46596d" style="font: 400 14px Arial,sans-serif" text-anchor="end">70</text>
+  <path d="M65 158h387" stroke="#d4dfe9" />
+  <text x="54" y="129" fill="#46596d" style="font: 400 14px Arial,sans-serif" text-anchor="end">75</text>
+  <path d="M65 124h387" stroke="#d4dfe9" />
+  <text x="54" y="95" fill="#46596d" style="font: 400 14px Arial,sans-serif" text-anchor="end">80</text>
+  <path d="M65 90h387" stroke="#d4dfe9" />
+  <text x="65.0" y="283" fill="#46596d" style="font: 400 14px Arial,sans-serif" text-anchor="middle">0</text>
+  <text x="142.4" y="283" fill="#46596d" style="font: 400 14px Arial,sans-serif" text-anchor="middle">20</text>
+  <text x="219.8" y="283" fill="#46596d" style="font: 400 14px Arial,sans-serif" text-anchor="middle">40</text>
+  <text x="297.20000000000005" y="283" fill="#46596d" style="font: 400 14px Arial,sans-serif" text-anchor="middle">60</text>
+  <text x="374.6" y="283" fill="#46596d" style="font: 400 14px Arial,sans-serif" text-anchor="middle">80</text>
+  <text x="452.0" y="283" fill="#46596d" style="font: 400 14px Arial,sans-serif" text-anchor="middle">100</text>
+  <text x="258" y="314" fill="#46596d" style="font: 400 14px Arial,sans-serif" text-anchor="middle">Target masking rate (%)</text>
+  <polyline points="65.00,139.36 103.70,137.00 142.40,151.87 181.10,159.47 219.80,170.66 258.50,178.97 297.20,194.40 335.90,196.10 374.60,198.27 413.30,198.13 452.00,204.93" fill="none" stroke="#1559b7" stroke-width="3" />
+  <circle cx="65.00" cy="139.36" r="4" fill="#1559b7" />
+  <circle cx="103.70" cy="137.00" r="4" fill="#1559b7" />
+  <circle cx="142.40" cy="151.87" r="4" fill="#1559b7" />
+  <circle cx="181.10" cy="159.47" r="4" fill="#1559b7" />
+  <circle cx="219.80" cy="170.66" r="4" fill="#1559b7" />
+  <circle cx="258.50" cy="178.97" r="4" fill="#1559b7" />
+  <circle cx="297.20" cy="194.40" r="4" fill="#1559b7" />
+  <circle cx="335.90" cy="196.10" r="4" fill="#1559b7" />
+  <circle cx="374.60" cy="198.27" r="4" fill="#1559b7" />
+  <circle cx="413.30" cy="198.13" r="4" fill="#1559b7" />
+  <circle cx="452.00" cy="204.93" r="4" fill="#1559b7" />
+  <polyline points="65.00,168.41 103.70,175.95 142.40,183.19 181.10,190.13 219.80,198.33 258.50,206.24 297.20,213.99 335.90,218.56 374.60,222.76 413.30,225.98 452.00,250.25" fill="none" stroke="#b04512" stroke-width="3" />
+  <circle cx="65.00" cy="168.41" r="4" fill="#b04512" />
+  <circle cx="103.70" cy="175.95" r="4" fill="#b04512" />
+  <circle cx="142.40" cy="183.19" r="4" fill="#b04512" />
+  <circle cx="181.10" cy="190.13" r="4" fill="#b04512" />
+  <circle cx="219.80" cy="198.33" r="4" fill="#b04512" />
+  <circle cx="258.50" cy="206.24" r="4" fill="#b04512" />
+  <circle cx="297.20" cy="213.99" r="4" fill="#b04512" />
+  <circle cx="335.90" cy="218.56" r="4" fill="#b04512" />
+  <circle cx="374.60" cy="222.76" r="4" fill="#b04512" />
+  <circle cx="413.30" cy="225.98" r="4" fill="#b04512" />
+  <circle cx="452.00" cy="250.25" r="4" fill="#b04512" />
+  <text x="535" y="68" fill="#152d45" style="font: 700 16px Arial,sans-serif" text-anchor="start">Mean absolute error</text>
+  <text x="524" y="265" fill="#46596d" style="font: 400 14px Arial,sans-serif" text-anchor="end">0.4</text>
+  <path d="M535 260h387" stroke="#d4dfe9" />
+  <text x="524" y="231" fill="#46596d" style="font: 400 14px Arial,sans-serif" text-anchor="end">0.6</text>
+  <path d="M535 226h387" stroke="#d4dfe9" />
+  <text x="524" y="197" fill="#46596d" style="font: 400 14px Arial,sans-serif" text-anchor="end">0.8</text>
+  <path d="M535 192h387" stroke="#d4dfe9" />
+  <text x="524" y="163" fill="#46596d" style="font: 400 14px Arial,sans-serif" text-anchor="end">1</text>
+  <path d="M535 158h387" stroke="#d4dfe9" />
+  <text x="524" y="129" fill="#46596d" style="font: 400 14px Arial,sans-serif" text-anchor="end">1.2</text>
+  <path d="M535 124h387" stroke="#d4dfe9" />
+  <text x="524" y="95" fill="#46596d" style="font: 400 14px Arial,sans-serif" text-anchor="end">1.4</text>
+  <path d="M535 90h387" stroke="#d4dfe9" />
+  <text x="535.0" y="283" fill="#46596d" style="font: 400 14px Arial,sans-serif" text-anchor="middle">0</text>
+  <text x="612.4" y="283" fill="#46596d" style="font: 400 14px Arial,sans-serif" text-anchor="middle">20</text>
+  <text x="689.8" y="283" fill="#46596d" style="font: 400 14px Arial,sans-serif" text-anchor="middle">40</text>
+  <text x="767.2" y="283" fill="#46596d" style="font: 400 14px Arial,sans-serif" text-anchor="middle">60</text>
+  <text x="844.6" y="283" fill="#46596d" style="font: 400 14px Arial,sans-serif" text-anchor="middle">80</text>
+  <text x="922.0" y="283" fill="#46596d" style="font: 400 14px Arial,sans-serif" text-anchor="middle">100</text>
+  <text x="728" y="314" fill="#46596d" style="font: 400 14px Arial,sans-serif" text-anchor="middle">Target masking rate (%)</text>
+  <polyline points="535.00,160.72 573.70,158.27 612.40,152.02 651.10,143.66 689.80,137.77 728.50,132.83 767.20,129.34 805.90,127.16 844.60,126.44 883.30,126.46 922.00,116.45" fill="none" stroke="#1559b7" stroke-width="3" />
+  <circle cx="535.00" cy="160.72" r="4" fill="#1559b7" />
+  <circle cx="573.70" cy="158.27" r="4" fill="#1559b7" />
+  <circle cx="612.40" cy="152.02" r="4" fill="#1559b7" />
+  <circle cx="651.10" cy="143.66" r="4" fill="#1559b7" />
+  <circle cx="689.80" cy="137.77" r="4" fill="#1559b7" />
+  <circle cx="728.50" cy="132.83" r="4" fill="#1559b7" />
+  <circle cx="767.20" cy="129.34" r="4" fill="#1559b7" />
+  <circle cx="805.90" cy="127.16" r="4" fill="#1559b7" />
+  <circle cx="844.60" cy="126.44" r="4" fill="#1559b7" />
+  <circle cx="883.30" cy="126.46" r="4" fill="#1559b7" />
+  <circle cx="922.00" cy="116.45" r="4" fill="#1559b7" />
+  <polyline points="535.00,233.61 573.70,230.68 612.40,227.34 651.10,224.13 689.80,220.38 728.50,216.80 767.20,213.94 805.90,212.08 844.60,210.88 883.30,210.26 922.00,204.01" fill="none" stroke="#b04512" stroke-width="3" />
+  <circle cx="535.00" cy="233.61" r="4" fill="#b04512" />
+  <circle cx="573.70" cy="230.68" r="4" fill="#b04512" />
+  <circle cx="612.40" cy="227.34" r="4" fill="#b04512" />
+  <circle cx="651.10" cy="224.13" r="4" fill="#b04512" />
+  <circle cx="689.80" cy="220.38" r="4" fill="#b04512" />
+  <circle cx="728.50" cy="216.80" r="4" fill="#b04512" />
+  <circle cx="767.20" cy="213.94" r="4" fill="#b04512" />
+  <circle cx="805.90" cy="212.08" r="4" fill="#b04512" />
+  <circle cx="844.60" cy="210.88" r="4" fill="#b04512" />
+  <circle cx="883.30" cy="210.26" r="4" fill="#b04512" />
+  <circle cx="922.00" cy="204.01" r="4" fill="#b04512" />
+</svg>
